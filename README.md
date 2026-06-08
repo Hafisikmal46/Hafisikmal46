@@ -12,15 +12,23 @@ Power BI dashboards that helped leadership make faster, data-backed calls.
 Also contributed to national-level data operations at **DOSM**,
 so I know what clean, reliable data actually takes.
 
+Currently contributing to AI/ML model training as **Data Annotator @ Appen AI** —
+delivering high-quality labeled datasets that go directly into production models.
+
 ---
 
 ## ⚡ What I Work With
 
-**Core:** Python · SQL · R  
-**Machine Learning:** XGBoost · Scikit-learn · SMOTE · Cross-validation  
+**Languages:** Python · R · SQL · VBA  
+**ML Algorithms:** Logistic Regression · Random Forest · Decision Tree · SVM · Naive Bayes · K-Means · Linear Regression · Neural Networks  
+**ML Frameworks:** Scikit-learn · XGBoost · TensorFlow · Keras · PyTorch  
 **Explainability:** SHAP · LIME · Feature Importance Analysis  
-**NLP:** Sentiment Analysis · Text Mining · TF-IDF · Feature Extraction  
-**Viz & Deployment:** Power BI · Plotly · Seaborn · Google Apps Script · Jupyter · Colab  
+**NLP:** NLTK · SpaCy · Sentiment Analysis · Text Mining · TF-IDF  
+**Data Wrangling:** Pandas · NumPy  
+**Visualization:** Power BI · Matplotlib · Seaborn · Plotly · Excel Charts  
+**Tools & Platforms:** Google Colab · Jupyter · VS Code · Git · Google Apps Script · Excel VBA · Knime · Altair AI Studio · Orange · SPSS  
+**Database:** MySQL · PostgreSQL  
+**Others:** Streamlit · OpenCV  
 
 ---
 
